@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment | AxleUp Auto & Garage | Houston, TX</title>
+  <meta name="description" content="Schedule your free auto inspection at AxleUp Auto & Garage in Houston, TX. Same-day slots available. Confirmed within 1 hour. Book online now." />
+  <link rel="canonical" href="https://www.axleup.com/book.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23E63946'/><text y='.9em' font-size='70' x='10'>🔧</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🔧</div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-primary">AxleUp</span>
+          <span class="nav-logo-sub">Auto & Garage</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="tel:+17134829900" class="nav-phone">📞 (713) 482-9900</a>
+        <a href="book.html" class="btn btn-primary btn-sm">Book Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About Us</a>
+    <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a><a href="contact.html">Contact</a>
+    <a href="book.html" class="btn btn-primary" style="margin-top:1rem;">Book Now</a>
+    <div class="mobile-menu-phone">📞 (713) 482-9900</div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container page-hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="breadcrumb-sep">›</span><span class="breadcrumb-current">Book Appointment</span>
+      </nav>
+      <span class="section-label">Schedule Your Service</span>
+      <h1 class="section-title">Schedule Your Service —<br><span>It's Fast & Free</span></h1>
+      <div class="red-line"></div>
+      <p class="section-subtitle">Most appointments confirmed within 1 hour. Same-day slots available Mon–Sat.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section class="section" id="booking">
+    <div class="container">
+      <div class="booking-layout">
+
+        <!-- FORM -->
+        <div class="fade-in-left">
+          <div class="booking-form-card">
+            <h2 style="font-family:var(--font-heading); font-size:1.8rem; margin-bottom:0.5rem; color:var(--white);">Book Your Appointment</h2>
+            <p style="margin-bottom:2rem; font-size:0.9rem;">Fill out the form below and we'll confirm your slot within 1 hour.</p>
+
+            <form id="bookingForm" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fullName">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" name="fullName" placeholder="John Smith" required autocomplete="name" />
+                  <span class="error-msg">Please enter your full name.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="phone">Phone Number *</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" placeholder="(713) 555-0000" required autocomplete="tel" />
+                  <span class="error-msg">Please enter a valid phone number.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address *</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="you@email.com" required autocomplete="email" />
+                <span class="error-msg">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="vehicleYear">Vehicle Year *</label>
+                  <input type="number" class="form-control" id="vehicleYear" name="vehicleYear" placeholder="2020" min="1980" max="2026" required />
+                  <span class="error-msg">Enter a valid year (1980–2026).</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="vehicleMake">Vehicle Make *</label>
+                  <select class="form-control" id="vehicleMake" name="vehicleMake" required>
+                    <option value="">Select Make</option>
+                    <option>Acura</option><option>Audi</option><option>BMW</option>
+                    <option>Cadillac</option><option>Chevrolet</option><option>Chrysler</option>
+                    <option>Dodge</option><option>Ford</option><option>GMC</option>
+                    <option>Honda</option><option>Hyundai</option><option>Infiniti</option>
+                    <option>Jeep</option><option>Kia</option><option>Lexus</option>
+                    <option>Lincoln</option><option>Mazda</option><option>Mercedes-Benz</option>
+                    <option>Mitsubishi</option><option>Nissan</option><option>Ram</option>
+                    <option>Subaru</option><option>Tesla</option><option>Toyota</option>
+                    <option>Volkswagen</option><option>Volvo</option><option>Other</option>
+                  </select>
+                  <span class="error-msg">Please select your vehicle make.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="vehicleModel">Vehicle Model *</label>
+                <input type="text" class="form-control" id="vehicleModel" name="vehicleModel" placeholder="e.g. Camry, F-150, Model 3" required />
+                <span class="error-msg">Please enter your vehicle model.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Services Needed * (select all that apply)</label>
+                <div class="checkbox-group">
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="oil-change" /> Oil Change & Fluids</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="brakes" /> Brake Repair</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="engine" /> Engine Diagnostics</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="transmission" /> Transmission</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="ac" /> AC & Heating</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="tires" /> Tire Services</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="alignment" /> Wheel Alignment</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="battery" /> Battery & Electrical</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="suspension" /> Suspension & Steering</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="inspection" /> TX State Inspection</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="detailing" /> Detailing</label>
+                  <label class="checkbox-item"><input type="checkbox" name="services" value="ev" /> EV & Hybrid</label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="prefDate">Preferred Date *</label>
+                  <input type="date" class="form-control" id="prefDate" name="prefDate" required />
+                  <span class="error-msg">Please select a preferred date.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="prefTime">Preferred Time *</label>
+                  <select class="form-control" id="prefTime" name="prefTime" required>
+                    <option value="">Select Time</option>
+                    <option>7:30 AM</option><option>8:00 AM</option><option>8:30 AM</option>
+                    <option>9:00 AM</option><option>9:30 AM</option><option>10:00 AM</option>
+                    <option>10:30 AM</option><option>11:00 AM</option><option>11:30 AM</option>
+                    <option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option>
+                    <option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option>
+                    <option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option>
+                    <option>4:30 PM</option><option>5:00 PM</option>
+                  </select>
+                  <span class="error-msg">Please select a preferred time.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="notes">Problem Description / Additional Notes</label>
+                <textarea class="form-control" id="notes" name="notes" rows="4" placeholder="Describe any symptoms, sounds, or concerns about your vehicle..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="hearAbout">How Did You Hear About Us?</label>
+                <select class="form-control" id="hearAbout" name="hearAbout">
+                  <option value="">Select an option</option>
+                  <option>Google Search</option><option>Google Maps</option>
+                  <option>Instagram</option><option>Facebook</option>
+                  <option>Yelp</option><option>Friend / Family Referral</option>
+                  <option>Drove By</option><option>Other</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submitBooking" style="font-size:1.05rem; padding:16px;">
+                Confirm My Appointment →
+              </button>
+
+              <!-- Promises -->
+              <div class="booking-promises">
+                <div class="promise-item">
+                  <span class="promise-icon">📞</span>
+                  Confirmation call within 1 hour
+                </div>
+                <div class="promise-item">
+                  <span class="promise-icon">🔍</span>
+                  Free visual inspection with every visit
+                </div>
+                <div class="promise-item">
+                  <span class="promise-icon">✅</span>
+                  No commitment required
+                </div>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="booking-sidebar fade-in-right">
+
+          <!-- Contact Card -->
+          <div class="sidebar-card">
+            <h3>Contact Information</h3>
+            <div class="footer-contact-item" style="margin-bottom:0.75rem;">
+              <span>📍</span>
+              <span>4820 Westheimer Rd<br>Houston, TX 77056</span>
+            </div>
+            <div class="footer-contact-item" style="margin-bottom:0.75rem;">
+              <span>📞</span>
+              <a href="tel:+17134829900" style="color:var(--white); font-weight:600;">(713) 482-9900</a>
+            </div>
+            <div class="footer-contact-item">
+              <span>📧</span>
+              <a href="mailto:hello@axleup.com" style="color:var(--muted);">hello@axleup.com</a>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="sidebar-card">
+            <h3>Hours of Operation</h3>
+            <table class="footer-hours-table" style="width:100%;">
+              <tr><td>Mon–Fri</td><td>7:30 AM – 6:30 PM</td></tr>
+              <tr><td>Saturday</td><td>8:00 AM – 4:00 PM</td></tr>
+              <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+            </table>
+          </div>
+
+          <!-- Map Card -->
+          <div class="sidebar-card">
+            <h3>Find Us</h3>
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.0!2d-95.4624!3d29.7371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z4820+Westheimer+Rd%2C+Houston%2C+TX+77056!5e0!3m2!1sen!2sus!4v1234567890"
+                allowfullscreen="" loading="lazy" title="AxleUp Auto & Garage location on Google Maps"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <a href="https://maps.google.com/?q=4820+Westheimer+Rd+Houston+TX+77056" target="_blank" rel="noopener" class="btn btn-outline btn-sm btn-full" style="margin-top:1rem;">🗺️ Get Directions</a>
+          </div>
+
+          <!-- Why Book Card -->
+          <div class="sidebar-card">
+            <h3>Why Book With Us</h3>
+            <div style="display:flex; flex-direction:column; gap:0.75rem;">
+              <div class="feature-block" style="padding:1rem; background:var(--bg-secondary);">
+                <div class="feature-icon-wrap" style="width:40px;height:40px;font-size:1.1rem;">🏆</div>
+                <div>
+                  <h4 style="font-size:0.9rem; margin-bottom:0.2rem;">ASE Certified</h4>
+                  <p style="font-size:0.8rem;">Every technician is nationally certified</p>
+                </div>
+              </div>
+              <div class="feature-block" style="padding:1rem; background:var(--bg-secondary);">
+                <div class="feature-icon-wrap" style="width:40px;height:40px;font-size:1.1rem;">🛡️</div>
+                <div>
+                  <h4 style="font-size:0.9rem; margin-bottom:0.2rem;">24-Month Warranty</h4>
+                  <p style="font-size:0.8rem;">Every repair fully covered</p>
+                </div>
+              </div>
+              <div class="feature-block" style="padding:1rem; background:var(--bg-secondary);">
+                <div class="feature-icon-wrap" style="width:40px;height:40px;font-size:1.1rem;">💰</div>
+                <div>
+                  <h4 style="font-size:0.9rem; margin-bottom:0.2rem;">Honest Pricing</h4>
+                  <p style="font-size:0.8rem;">No surprise charges — ever</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:1rem; display:inline-flex;">
+            <div class="nav-logo-icon">🔧</div>
+            <div class="nav-logo-text"><span class="nav-logo-primary">AxleUp</span><span class="nav-logo-sub">Auto & Garage</span></div>
+          </a>
+          <p>"We Fix Cars. We Earn Trust."</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="https://maps.google.com/?q=4820+Westheimer+Rd+Houston+TX+77056" class="social-link" target="_blank" rel="noopener" aria-label="Google Maps">🗺️</a>
+            <a href="#" class="social-link" aria-label="Yelp">⭐</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Home</a></li><li><a href="services.html">→ Services</a></li>
+            <li><a href="about.html">→ About Us</a></li><li><a href="gallery.html">→ Gallery</a></li>
+            <li><a href="testimonials.html">→ Testimonials</a></li><li><a href="book.html">→ Book Now</a></li>
+            <li><a href="contact.html">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact Us</h3>
+          <div class="footer-contact-item"><span>📍</span><span>4820 Westheimer Rd<br>Houston, TX 77056</span></div>
+          <div class="footer-contact-item"><span>📞</span><a href="tel:+17134829900" style="color:var(--muted);">(713) 482-9900</a></div>
+          <div class="footer-contact-item"><span>📧</span><a href="mailto:hello@axleup.com" style="color:var(--muted);">hello@axleup.com</a></div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Hours</h3>
+          <table class="footer-hours-table">
+            <tr><td>Mon–Fri</td><td>7:30 AM – 6:30 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 4:00 PM</td></tr>
+            <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+        <p>© 2024 AxleUp Auto & Garage. All Rights Reserved.</p>
+        <span class="footer-cert-badges">ASE Certified | AAA Approved | NAPA AutoCare Center</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script>
+    // Set minimum date to today for date picker
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('prefDate').setAttribute('min', today);
+  </script>
+</body>
+</html>
